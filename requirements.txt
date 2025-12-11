@@ -1,0 +1,9 @@
+numpy
+requests
+tiktoken
+torch
+torchvision
+torchaudio
+transformers
+datasets
+tqdm
